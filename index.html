@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода сейчас</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Погода сейчас</h1>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Введите город">
+            <button id="searchButton">Поиск</button>
+        </div>
+        <div id="weatherResult" class="weather-card" style="display: none;"></div>
+        <div id="footer" class="footer" style="display: none;">Данные взяты из OpenWeather</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
